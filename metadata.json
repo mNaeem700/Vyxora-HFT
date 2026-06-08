@@ -1,0 +1,6 @@
+{
+  "name": "Vyxora HFT",
+  "description": "Ultra low-latency high frequency trading engine, machine learning signal modeler, and performance analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
